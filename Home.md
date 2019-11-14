@@ -3,7 +3,7 @@
 
 `ept-ecs` is a Typescript [Entity-component-system](https://en.wikipedia.org/wiki/Entity_component_system) framework.
 
-**:warning: This is still a work in progress!**
+**:warning: This is still a work in progress!**  
 All major features are implemented, but some of them are not optimized yet. As it is, I'd advise you not to use it for commercial games.
 
 - [How to use/Getting start](https://github.com/Eptwalabha/ept-ecs/wiki/Getting-start)
