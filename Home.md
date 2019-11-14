@@ -6,8 +6,8 @@
 **/!\ This is still a work in progress!**
 All major features are implemented, but some of them are not optimized yet. As it is, I'd advise you not to use it for commercial games.
 
-- [How to use/Getting start]()
-- [List of examples/use cases]()
+- [How to use/Getting start](https://github.com/Eptwalabha/ept-ecs/wiki/Getting-start)
+- [List of examples/use cases](https://github.com/Eptwalabha/ept-ecs/wiki/Examples)
 
 ## Add this to your project
 simply run the following command:
