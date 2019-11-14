@@ -25,11 +25,11 @@ npm install --save-dev ept-ecs
 
 ## TODO
 
-- [ ] Optimize everything
-- [x] Add a DelayedEntitySystem
-- [x] Add a IntervalSystem & IntervalEntitySystem
-- [x] Battle test the bloody thing
-- [x] Host it on Github
-- [x] Write examples on how to use/implement Systems
-- [ ] Write a proper wiki on how to use the lib (**in progress**)
-- [ ] World.serialize()
+- :white_check_mark: Optimize everything
+- :heavy_check_mark: Add a DelayedEntitySystem
+- :heavy_check_mark: Add a IntervalSystem & IntervalEntitySystem
+- :heavy_check_mark: Battle test the bloody thing
+- :heavy_check_mark: Host it on Github
+- :heavy_check_mark: Write examples on how to use/implement Systems
+- :white_check_mark: Write a proper wiki on how to use the lib (**in progress**)
+- :white_check_mark: World.serialize()
